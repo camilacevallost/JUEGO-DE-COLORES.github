@@ -1,0 +1,32 @@
+body {
+    background-color: #1662d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.contenedor-juego {
+    text-align: center;
+    background: rgb(116, 205, 223);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.boton-adivinar {
+    background-color: #4CAF50; 
+    color: white;
+    padding: 15px 32px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: progress;
+    transition: 0.3s;
+}
+
+.boton-adivinar:hover {
+    background-color: #45a049;
+    transform: scale(1.1); 
+}
